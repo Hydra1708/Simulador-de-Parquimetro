@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Simulador De Parquímetro</h1>
+    </header>
+    <main>
+        <section>
+            <h1>Valores</h1>
+            <ul>
+                <li>30 minutos - R$ 1,00</li>
+                <li>60 minutos - R$ 1,75</li>
+                <li>120 minutos(máximo) - R$ 3,00</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Quanto deseja pagar?</h2>
+            <label for="valorPago">Valor: </label>
+            <input type="number" id="valorPago" name="valorPagamento">
+
+            <button type="button" onclick="acoes.executarAçõesParquimetro()">Pagar</button>
+            <p id="mensagemDeErro"></p>
+            <p id="tempo"></p>
+            <p id="troco"></p>
+        </section>
+    </main>
+</body>
+</html>
